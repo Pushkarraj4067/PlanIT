@@ -25,16 +25,14 @@ Users can enter their destination, travel dates, budget, preferred travel style,
 
 ## 📸 Application Preview
 
-> Screenshots will be added after the application interface is captured.
+### Landing Page
+![PlanIT Landing Page](./screenshots/landing-page.png)
 
-### Dashboard
-![Plan-IT Dashboard](screenshots/dashboard.png)
+### Features and AI Agents
+![PlanIT Features](./screenshots/features-and-agents.png)
 
-### Trip Planner
-![Plan-IT Trip Planner](screenshots/trip-planner.png)
-
-### AI Chat Assistant
-![Plan-IT AI Chat](screenshots/ai-chat.png)
+### Signup Page
+![PlanIT Signup](./screenshots/signup-page.png)
 
 ---
 
